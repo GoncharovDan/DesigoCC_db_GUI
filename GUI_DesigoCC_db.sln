@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11222.15 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI_DesigoCC_db", "GUI_DesigoCC_db\GUI_DesigoCC_db.csproj", "{8C601C90-2421-44E8-A28C-2BE77E4F4CA6}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "DesigoAppSetup", "DesigoAppSetup\DesigoAppSetup.vdproj", "{7A810E56-192C-B2B3-1541-B1896F811158}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{2A220B18-C6A0-41FE-B9E2-F41D2E62C987}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C601C90-2421-44E8-A28C-2BE77E4F4CA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C601C90-2421-44E8-A28C-2BE77E4F4CA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C601C90-2421-44E8-A28C-2BE77E4F4CA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C601C90-2421-44E8-A28C-2BE77E4F4CA6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A810E56-192C-B2B3-1541-B1896F811158}.Debug|Any CPU.ActiveCfg = Debug
+		{7A810E56-192C-B2B3-1541-B1896F811158}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8EE34B07-8AD4-40BF-9DA5-ACF3C5645532}
+	EndGlobalSection
+EndGlobal
